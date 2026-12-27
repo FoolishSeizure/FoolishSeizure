@@ -2,7 +2,7 @@ body {
   background-color: #1f1854;
   color: #3acaf2;
   font-family: "Alumni Sans Pinstripe", sans-serif;
-  font-weight: 400;
+  font-weight: 800;
   font-style: normal;
 }
 
@@ -10,14 +10,14 @@ header {
   display: flex;
   background-color: #e07828;
   font-family: "Alumni Sans Pinstripe", sans-serif;
-  font-weight: 600;
+  font-weight: 1000;
   font-style: bold;
 }
 footer {
   display: flex;
   background-color: #e07828;
   font-family: "Alumni Sans Pinstripe", sans-serif;
-  font-weight: 600;
+  font-weight: 1000;
   font-style: bold;
 }
 a {
@@ -25,12 +25,12 @@ a {
 }
 .alumni-sans-pinstripe-regular {
   font-family: "Alumni Sans Pinstripe", sans-serif;
-  font-weight: 400;
+  font-weight: 800;
   font-style: normal;
 }
 
 .alumni-sans-pinstripe-regular-italic {
   font-family: "Alumni Sans Pinstripe", sans-serif;
-  font-weight: 400;
+  font-weight: 800;
   font-style: italic;
 }
