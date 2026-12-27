@@ -35,6 +35,9 @@ footer {
 a {
   color: #79d1e0;
 }
+.secret_link {
+  color: #e07828;
+}
 .album {
   display: flex;
   background-color: #2a2457;
