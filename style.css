@@ -32,6 +32,11 @@ footer {
 a {
   color: #79d1e0;
 }
+.album {
+  font-size: 2em;
+  background-color: #2a2457;
+  border: 10px solid #0c0829;
+}
 .alumni-sans-pinstripe-regular {
   font-family: "Alumni Sans Pinstripe", sans-serif;
   font-weight: 800;
