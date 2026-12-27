@@ -10,14 +10,16 @@ body {
 header {
   display: flex;
   background-color: #e07828;
+  color: #313695;
   font-family: "Alumni Sans Pinstripe", sans-serif;
   font-weight: 1000;
   font-style: normal;
-  font-size: 5em;
+  font-size: 3em;
 }
 footer {
   display: flex;
   background-color: #e07828;
+  color: #313695;
   font-family: "Alumni Sans Pinstripe", sans-serif;
   font-weight: 1000;
   font-style: normal;
